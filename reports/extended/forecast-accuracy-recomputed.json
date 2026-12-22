@@ -1,0 +1,75 @@
+{
+  "source": "https://atlaswebapp.paradoxailab.com/accuracy/?days=30&city=delhi&var=pm25",
+  "methodology": "Weighted aggregate of published daily summaries using n; RMSE is square root of weighted squared daily RMSE.",
+  "rows": 426,
+  "distinctDates": 29,
+  "firstDay": "2026-11-23",
+  "lastDay": "2026-12-21",
+  "model": {
+    "atlas-100m": {
+      "n": 200408,
+      "mae": 36.8883,
+      "rmse": 52.7705,
+      "bias": -1.6316,
+      "persistenceMae": 52.8214,
+      "aqiHitPct": 53.0678,
+      "coveragePct": 76.6576
+    },
+    "atlas-delhi-v1.3": {
+      "n": 200408,
+      "mae": 39.9795,
+      "rmse": 56.5078,
+      "bias": -18.9107,
+      "persistenceMae": 52.8214,
+      "aqiHitPct": 47.6004,
+      "coveragePct": 82.6459
+    },
+    "atlas-india-v1.0": {
+      "n": 200408,
+      "mae": 38.0802,
+      "rmse": 53.422,
+      "bias": -12.1153,
+      "persistenceMae": 52.8214,
+      "aqiHitPct": 49.953,
+      "coveragePct": 78.4799
+    },
+    "cams": {
+      "n": 325321,
+      "mae": 55.3586,
+      "rmse": 74.9429,
+      "bias": -26.4399,
+      "persistenceMae": 54.3518,
+      "aqiHitPct": 36.6029,
+      "coveragePct": null
+    },
+    "atlas-w-delhi": {
+      "n": 183503,
+      "mae": 37.9219,
+      "rmse": 53.4113,
+      "bias": -2.579,
+      "persistenceMae": 54.4509,
+      "aqiHitPct": 52.0063,
+      "coveragePct": 79.8788
+    }
+  },
+  "atlasSkillVsCamsPct": 33.3648,
+  "atlasSkillVsPersistencePct": 30.1641,
+  "atlasLeadBands": [
+    {
+      "lead": "1-6",
+      "count": 62774,
+      "mae": 29.2326
+    },
+    {
+      "lead": "7-12",
+      "count": 59639,
+      "mae": 39.1235
+    },
+    {
+      "lead": "13-24",
+      "count": 77995,
+      "mae": 41.3408
+    }
+  ],
+  "caveat": "Atlas and CAMS counts differ. Aggregated rows do not establish a paired station/hour/lead comparison or independently validate underlying observations."
+}

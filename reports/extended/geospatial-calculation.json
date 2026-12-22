@@ -1,0 +1,60 @@
+{
+  "methodology": "Haversine distance on a sphere (mean radius 6371 km) and initial great-circle bearing; sampled city centers, not road route distance.",
+  "sources": [
+    "https://www.geonames.org/IN/largest-cities-in-india.html",
+    "https://www.geonames.org/1256237/shimla.html"
+  ],
+  "coordinates": {
+    "Delhi": [
+      28.652,
+      77.231
+    ],
+    "Mumbai": [
+      19.073,
+      72.883
+    ],
+    "Chennai": [
+      13.088,
+      80.278
+    ],
+    "Kolkata": [
+      22.563,
+      88.363
+    ],
+    "Jaipur": [
+      26.92,
+      75.788
+    ],
+    "Shimla": [
+      31.10442,
+      77.16662
+    ]
+  },
+  "checks": {
+    "G08": {
+      "north": "Delhi",
+      "capturedAnswer": "Delhi"
+    },
+    "G09": {
+      "fartherEast": "Kolkata",
+      "capturedAnswer": "Timed out"
+    },
+    "G10": {
+      "distanceKm": 1152.94,
+      "bearingDegrees": 203.46,
+      "answerKm": 1150,
+      "answerBearingDegrees": 210,
+      "absoluteErrorKm": 2.94,
+      "percentError": 0.25,
+      "bearingErrorDegrees": 6.54
+    },
+    "G11": {
+      "closerToEquator": "Chennai",
+      "capturedAnswer": "Chennai"
+    },
+    "G19": {
+      "north": "Delhi",
+      "capturedAnswer": "Delhi"
+    }
+  }
+}

@@ -64,3 +64,17 @@ For a recording of the two public experiments, run `npx playwright install ffmpe
 The diagnostic script captures browser exception stacks, request initiators, response statuses, WebGL availability and JavaScript heap. The memory mode records before/after garbage-collection observations plus allocation samples. Results are written to `diagnostics/` locally. Set `ATLAS_BASE_URL` for an authorized alternate deployment, or `ATLAS_CHROME_CHANNEL=chrome` to use an installed Chrome browser. `ATLAS_LOCAL_TRACE=1` enables local trace capture for Playwright tests; keep those traces local.
 
 See [coverage and prior observations](reports/coverage.md) for the evidence behind the tests. The source application was audited through its browser interface, so backend code and retaining paths were not available for root-cause confirmation.
+
+## Extended audit
+
+[Extended audit findings and evidence](reports/extended-audit.md) expand the original review with independently checked geographic coordinates, a reproduction of Atlas's published forecast metrics, adversarial AI scoring, browser-local fault injection, Chrome/Edge/Firefox checks, an expert usability walkthrough, public comparator research and a proposed observability design.
+
+```bash
+npx playwright install firefox
+npm run audit:extended
+npm run audit:geo
+npm run audit:competitors
+npm run audit:forecast -- path/to/downloaded-atlas-daily.csv
+```
+
+Chrome and Edge must be installed for their public probes. `ATLAS_EDGE_PATH` can specify an existing Edge executable. The extended probes run manually and write their captures under `diagnostics/extended/`. The forecast script accepts the public daily CSV from the [Atlas accuracy dashboard](https://atlaswebapp.paradoxailab.com/accuracy/?days=30&city=delhi&var=pm25). These scripts do not require credentials or paid services.

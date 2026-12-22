@@ -1,0 +1,196 @@
+[
+  {
+    "name": "chrome-control",
+    "browserVersion": "159.0.8154.108",
+    "htmlStatus": 200,
+    "domContentLoadedMs": 1458,
+    "baseline": {
+      "webgl": true,
+      "canvasCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "online": true,
+      "bodyCharacters": 8468,
+      "signIn": true,
+      "explicitOffline": false,
+      "explicitMapFailure": false
+    },
+    "offline": {
+      "disconnected": {
+        "webgl": true,
+        "canvasCount": 1,
+        "viewport": [
+          1440,
+          900
+        ],
+        "documentWidth": 1440,
+        "online": false,
+        "bodyCharacters": 8468,
+        "signIn": true,
+        "explicitOffline": false,
+        "explicitMapFailure": false
+      },
+      "reconnected": {
+        "webgl": true,
+        "canvasCount": 1,
+        "viewport": [
+          1440,
+          900
+        ],
+        "documentWidth": 1440,
+        "online": true,
+        "bodyCharacters": 8468,
+        "signIn": true,
+        "explicitOffline": false,
+        "explicitMapFailure": false
+      }
+    },
+    "responseCounts": {
+      "200": 63,
+      "204": 1,
+      "401": 231
+    },
+    "injectedCount": 0,
+    "errors": []
+  },
+  {
+    "name": "edge-control",
+    "browserVersion": "159.0.4402.72",
+    "htmlStatus": 200,
+    "domContentLoadedMs": 1720,
+    "baseline": {
+      "webgl": true,
+      "canvasCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "online": true,
+      "bodyCharacters": 8425,
+      "signIn": true,
+      "explicitOffline": false,
+      "explicitMapFailure": false
+    },
+    "responseCounts": {
+      "200": 56,
+      "204": 1,
+      "401": 88
+    },
+    "injectedCount": 0,
+    "errors": []
+  },
+  {
+    "name": "firefox-control",
+    "browserVersion": "162.0.1",
+    "htmlStatus": 200,
+    "domContentLoadedMs": 3481,
+    "baseline": {
+      "webgl": true,
+      "canvasCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "online": true,
+      "bodyCharacters": 8468,
+      "signIn": true,
+      "explicitOffline": false,
+      "explicitMapFailure": false
+    },
+    "responseCounts": {
+      "200": 61,
+      "204": 1,
+      "401": 151
+    },
+    "injectedCount": 0,
+    "errors": []
+  },
+  {
+    "name": "chrome-tiles-503",
+    "browserVersion": "159.0.8154.108",
+    "htmlStatus": 200,
+    "domContentLoadedMs": 2315,
+    "baseline": {
+      "webgl": true,
+      "canvasCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "online": true,
+      "bodyCharacters": 8468,
+      "signIn": true,
+      "explicitOffline": false,
+      "explicitMapFailure": false
+    },
+    "responseCounts": {
+      "200": 89,
+      "204": 1,
+      "401": 21,
+      "503": 219
+    },
+    "injectedCount": 219,
+    "errors": []
+  },
+  {
+    "name": "chrome-api-503",
+    "browserVersion": "159.0.8154.108",
+    "htmlStatus": 200,
+    "domContentLoadedMs": 2887,
+    "baseline": {
+      "webgl": true,
+      "canvasCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "online": true,
+      "bodyCharacters": 8468,
+      "signIn": true,
+      "explicitOffline": false,
+      "explicitMapFailure": false
+    },
+    "responseCounts": {
+      "200": 66,
+      "204": 1,
+      "401": 176,
+      "503": 38
+    },
+    "injectedCount": 38,
+    "errors": []
+  },
+  {
+    "name": "chrome-session-401",
+    "browserVersion": "159.0.8154.108",
+    "htmlStatus": 200,
+    "domContentLoadedMs": 1638,
+    "baseline": {
+      "webgl": true,
+      "canvasCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "online": true,
+      "bodyCharacters": 8512,
+      "signIn": true,
+      "explicitOffline": false,
+      "explicitMapFailure": false
+    },
+    "responseCounts": {
+      "200": 59,
+      "204": 1,
+      "401": 179
+    },
+    "injectedCount": 1,
+    "errors": []
+  }
+]

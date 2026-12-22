@@ -11,7 +11,11 @@
     "report": "playwright show-report",
     "diagnose": "node scripts/diagnose.cjs",
     "demo": "node scripts/demo.cjs",
-    "summarize": "node scripts/summarize-results.cjs"
+    "summarize": "node scripts/summarize-results.cjs",
+    "audit:extended": "node scripts/extended-audit.cjs",
+    "audit:competitors": "node scripts/extended-audit.cjs --competitors",
+    "audit:geo": "node scripts/geospatial-check.cjs",
+    "audit:forecast": "node scripts/forecast-accuracy.cjs"
   },
   "engines": { "node": ">=22" },
   "devDependencies": {
