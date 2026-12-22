@@ -22,13 +22,13 @@ npm run report
 | Audit ID | Test | Expected behavior |
 |---|---|---|
 | F01 | Normal public entry | Sign-in is visible with working WebGL |
-| B-00 | Isolated WebGL-disabled entry | Shell and sign-in remain visible; no uncaught graphics exception |
-| B-01 | Public startup request capture | No premature protected tile or data requests |
-| B-02 | Signed-in navigation | Switching to Workspace dismisses Search |
-| B-03 | Hindi forecast | Audited English warning text is absent when warnings occur |
-| B-04 | 2D-to-3D smoke | Return to 3D works; early and late imagery screenshots require visual review |
-| B-05 | axe-core scan | Sectors has no contrast or label-in-name violations |
-| B-06 | Opt-in AI timestamp test | Any returned, parseable IST and UTC timestamps represent the same instant |
+| [B-00](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/1) | Isolated WebGL-disabled entry | Shell and sign-in remain visible; no uncaught graphics exception |
+| [B-01](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/2) | Public startup request capture | No premature protected tile or data requests |
+| [B-02](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/3) | Signed-in navigation | Switching to Workspace dismisses Search |
+| [B-03](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/4) | Hindi forecast | Audited English warning text is absent when warnings occur |
+| [B-04](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/5) | 2D-to-3D smoke | Return to 3D works; early and late imagery screenshots require visual review |
+| [B-05](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/6) | axe-core scan | Sectors has no contrast or label-in-name violations |
+| [B-06](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues/7) | Opt-in AI timestamp test | Any returned, parseable IST and UTC timestamps represent the same instant |
 | U-03 | Mobile viewport | Forecast fits a 390-pixel viewport without horizontal overflow |
 
 ## CI and evidence
