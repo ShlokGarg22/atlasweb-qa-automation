@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:00.150 --> 00:00:05.026
+This walkthrough highlights the AtlasWeb engineering audit, including reproduced
+
+2
+00:00:05.026 --> 00:00:09.963
+bugs, captured evidence, and an independently tested graphics recovery prototype.
+
+3
+00:00:10.263 --> 00:00:15.190
+WebGL failure. We opened AtlasWeb in two isolated Chrome sessions.
+
+4
+00:00:15.190 --> 00:00:17.728
+Normal graphics rendered the page.
+
+5
+00:00:17.728 --> 00:00:23.402
+With WebGL disabled, the entire viewport went black and the console reported
+
+6
+00:00:23.402 --> 00:00:25.492
+an initialization exception.
+
+7
+00:00:25.792 --> 00:00:31.778
+Network requests. Before authentication, we recorded 196 protected requests
+
+8
+00:00:31.778 --> 00:00:34.412
+locally and 95 in GitHub Actions.
+
+9
+00:00:34.412 --> 00:00:36.567
+The expected count is zero.
+
+10
+00:00:36.567 --> 00:00:41.435
+Protected requests should wait until authentication succeeds.
+
+11
+00:00:41.735 --> 00:00:47.958
+AI inconsistency. Three fresh chats received identical PM2.5 readings.
+
+12
+00:00:47.958 --> 00:00:53.026
+Atlas returned 15, 25, and 15 micrograms per cubic metre.
+
+13
+00:00:53.026 --> 00:00:55.071
+The correct mean is 25.
+
+14
+00:00:55.071 --> 00:00:57.116
+Two answers were wrong.
+
+15
+00:00:57.116 --> 00:01:01.828
+Numerical calculations need deterministic validation.
+
+16
+00:01:02.128 --> 00:01:08.310
+Mobile performance. With constrained CPU and network conditions, document load
+
+17
+00:01:08.310 --> 00:01:11.798
+increased from 0.84 seconds to 9.40 seconds.
+
+18
+00:01:11.798 --> 00:01:15.919
+Imagery was initially blank but eventually rendered.
+
+19
+00:01:15.919 --> 00:01:17.742
+Search remained usable.
+
+20
+00:01:18.042 --> 00:01:23.015
+Data integrity. A saved QA project retained all 30 final labels.
+
+21
+00:01:23.015 --> 00:01:29.465
+A controlled save failure retained the form, and retry created exactly one project.
+
+22
+00:01:29.465 --> 00:01:33.816
+However, active map layer selection reset after refresh.
+
+23
+00:01:34.116 --> 00:01:40.752
+ML scoring validation. A synthetic nine-row test scored 77.78 percent accuracy
+
+24
+00:01:40.752 --> 00:01:42.284
+and 0.75 macro F1.
+
+25
+00:01:42.284 --> 00:01:45.602
+Independent calculations matched Atlas.
+
+26
+00:01:45.602 --> 00:01:51.643
+The system also correctly rejected a prediction outside the test split.
+
+27
+00:01:51.943 --> 00:01:56.684
+Working solution. Here is the independent WebGL recovery prototype.
+
+28
+00:01:56.684 --> 00:01:58.877
+First, the map starts normally.
+
+29
+00:01:58.877 --> 00:02:01.708
+We trigger a simulated graphics failure.
+
+30
+00:02:01.708 --> 00:02:05.529
+A fallback appears while other tools remain available.
+
+31
+00:02:05.529 --> 00:02:10.269
+We open the sample workspace, filter records, and restore graphics.
+
+32
+00:02:10.269 --> 00:02:13.029
+The workspace and search remain intact.
+
+33
+00:02:13.329 --> 00:02:18.984
+Automated regression tests. Three Playwright tests passed locally and in GitHub
+
+34
+00:02:18.984 --> 00:02:24.496
+Actions, covering normal startup, disabled WebGL, and actual graphics context
+
+35
+00:02:24.496 --> 00:02:25.999
+loss and restoration.
+
+36
+00:02:26.299 --> 00:02:31.602
+Engineering roadmap. The roadmap prioritizes graphics recovery and authentication,
+
+37
+00:02:31.602 --> 00:02:36.129
+followed by numerical validation and improvements to task reliability.
+
+38
+00:02:36.429 --> 00:02:41.149
+The audit report, GitHub repository, and working prototype provide reproducible
+
+39
+00:02:41.149 --> 00:02:45.571
+evidence and measurable acceptance criteria for each proposed improvement.
