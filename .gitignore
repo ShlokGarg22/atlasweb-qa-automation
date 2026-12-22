@@ -1,6 +1,8 @@
 node_modules/
 playwright-report/
 test-results/
+prototype-report/
+prototype-results/
 diagnostics/
 .auth/
 .env

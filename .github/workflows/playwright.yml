@@ -35,3 +35,26 @@ jobs:
             playwright-report/
             test-results/results.json
           retention-days: 14
+
+  prototype-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Run independent graphics fallback tests
+        run: npm run test:prototype
+      - name: Upload prototype test report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: graphics-prototype-report
+          path: |
+            prototype-report/
+            prototype-results/results.json
+          retention-days: 14

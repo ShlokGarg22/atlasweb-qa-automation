@@ -78,3 +78,17 @@ npm run audit:forecast -- path/to/downloaded-atlas-daily.csv
 ```
 
 Chrome and Edge must be installed for their public probes. `ATLAS_EDGE_PATH` can specify an existing Edge executable. The extended probes run manually and write their captures under `diagnostics/extended/`. The forecast script accepts the public daily CSV from the [Atlas accuracy dashboard](https://atlaswebapp.paradoxailab.com/accuracy/?days=30&city=delhi&var=pm25). These scripts do not require credentials or paid services.
+
+## Working graphics-fallback prototype and engineering plan
+
+[Prototype source](docs/index.html) · [Test evidence and screenshots](reports/prototype/README.md) · [Engineering roadmap](reports/engineering-roadmap.md)
+
+This independent prototype demonstrates a potential B-00 fix. The application shell renders separately from WebGL. Navigation and sample data tools stay usable even when graphics initialization fails or the graphics context is lost. It does not modify AtlasWeb's deployed code or require authentication.
+
+```bash
+npm run prototype
+# In a separate terminal, or after stopping the server:
+npm run test:prototype
+```
+
+Use the prototype's simulated failure control to see the recovery flow. The automated suite checks normal graphics and local simulation, a real Chrome instance with WebGL disabled, and actual WebGL context loss/restoration. GitHub Actions has a separate job for these offline tests.

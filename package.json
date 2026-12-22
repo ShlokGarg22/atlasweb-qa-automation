@@ -15,7 +15,9 @@
     "audit:extended": "node scripts/extended-audit.cjs",
     "audit:competitors": "node scripts/extended-audit.cjs --competitors",
     "audit:geo": "node scripts/geospatial-check.cjs",
-    "audit:forecast": "node scripts/forecast-accuracy.cjs"
+    "audit:forecast": "node scripts/forecast-accuracy.cjs",
+    "prototype": "node scripts/serve-prototype.cjs",
+    "test:prototype": "playwright test -c playwright.prototype.config.cjs"
   },
   "engines": { "node": ">=22" },
   "devDependencies": {
