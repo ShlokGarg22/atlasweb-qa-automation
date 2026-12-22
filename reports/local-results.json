@@ -1,0 +1,50 @@
+{
+  "recordedAt": "2026-12-22T05:27:04.456Z",
+  "durationMs": 55753.657,
+  "expected": 1,
+  "unexpected": 2,
+  "skipped": 0,
+  "cases": [
+    {
+      "test": "F01: normal browser can reach public sign-in @smoke",
+      "status": "passed",
+      "durationMs": 7,
+      "observation": {
+        "webgl": true,
+        "signIn": true,
+        "bodyCharacters": 8468,
+        "prematureProtectedRequests": 196,
+        "unauthorizedResponses": 183,
+        "errors": []
+      }
+    },
+    {
+      "test": "B-01: protected data and map requests wait for authentication @regression",
+      "status": "failed",
+      "durationMs": 9,
+      "observation": {
+        "webgl": true,
+        "signIn": true,
+        "bodyCharacters": 8468,
+        "prematureProtectedRequests": 196,
+        "unauthorizedResponses": 183,
+        "errors": []
+      }
+    },
+    {
+      "test": "B-00: sign-in remains available when WebGL cannot initialize @regression",
+      "status": "failed",
+      "durationMs": 8940,
+      "observation": {
+        "webgl": false,
+        "signIn": false,
+        "bodyCharacters": 0,
+        "prematureProtectedRequests": 11,
+        "unauthorizedResponses": 10,
+        "errors": [
+          "WebGL initialization exception"
+        ]
+      }
+    }
+  ]
+}

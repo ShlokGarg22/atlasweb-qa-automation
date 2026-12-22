@@ -1,2 +1,66 @@
-# atlasweb-qa-automation
-Evidence-based browser QA, Playwright regression tests, and reproducible technical diagnostics for AtlasWeb.
+# AtlasWeb QA Automation
+
+Independent product QA and engineering audit companion. This repository contains reproducible Playwright checks, a public regression pipeline, and browser diagnostics that trace the critical black-screen and pre-authentication request defects. It is based on the AtlasWeb audit performed on 22 December 2026.
+
+[Latest local results](reports/latest-run.md) · [Coverage and evidence](reports/coverage.md) · [Demo recordings](reports/demo/README.md) · [GitHub Actions runs](https://github.com/ShlokGarg22/atlasweb-qa-automation/actions) · [Issue tracker](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues)
+
+## Quick start
+
+Requires Node.js 22 or later and a network connection to the test site. Dependencies are pinned in the lockfile.
+
+```bash
+npm ci
+npx playwright install chromium
+npm test
+npm run report
+```
+
+`npm test` runs three checks with a single worker and no retries. It uses two fresh, unauthenticated browser sessions. The normal session verifies that the public sign-in screen works and detects premature protected requests. The second session disables WebGL and tests that sign-in remains available. The suite asserts desired product behavior. Known defects therefore appear as genuine failures until the product is fixed.
+
+## Tests and coverage
+
+| Audit ID | Test | Expected behavior |
+|---|---|---|
+| F01 | Normal public entry | Sign-in is visible with working WebGL |
+| B-00 | Isolated WebGL-disabled entry | Shell and sign-in remain visible; no uncaught graphics exception |
+| B-01 | Public startup request capture | No premature protected tile or data requests |
+| B-02 | Signed-in navigation | Switching to Workspace dismisses Search |
+| B-03 | Hindi forecast | Audited English warning text is absent when warnings occur |
+| B-04 | 2D-to-3D smoke | Return to 3D works; early and late imagery screenshots require visual review |
+| B-05 | axe-core scan | Sectors has no contrast or label-in-name violations |
+| B-06 | Opt-in AI timestamp test | Any returned, parseable IST and UTC timestamps represent the same instant |
+| U-03 | Mobile viewport | Forecast fits a 390-pixel viewport without horizontal overflow |
+
+## CI and evidence
+
+The [GitHub Actions workflow](.github/workflows/playwright.yml) runs public checks on pushes to main and on manual dispatch. Open a workflow run and download `atlasweb-playwright-report` to view its HTML results and JSON. The report includes actual public-page screenshot attachments and sanitized request observations. A red job is a valid regression signal when a known problem still exists. No paid service or account credential is needed for the public tests.
+
+Public tests deliberately use two short observations rather than issuing high-volume load tests. They do not submit data, call AI, or change an account. The request check observes ordinary browser activity without independently calling private endpoints.
+
+## Optional signed-in tests
+
+With permission to use the test site, create a local browser authentication state. Sign in manually in the Playwright codegen window, then close it to save the state.
+
+```bash
+mkdir .auth
+npx playwright codegen --save-storage=.auth/state.json https://atlaswebapp.paradoxailab.com/
+npm run test:authenticated
+npm run report
+```
+
+Never commit `.auth/`, credentials, authenticated screenshots or traces. Signed-in checks are intentionally disabled in CI. Live content varies, so the Hindi and imagery checks have stated scope limits. Authenticated scripts are mapped to the audit steps and have not been re-run with a fresh authenticated session in this repository.
+
+An optional B-06 test submits one live AI question. It requires `ATLAS_RUN_AI=1` and the local auth state. Run `npm run test:ai`; a response without both parseable timestamps is marked skipped and needs manual review.
+
+## Technical investigation
+
+```bash
+npm run diagnose
+npm run diagnose -- --memory
+```
+
+For a recording of the two public experiments, run `npx playwright install ffmpeg` followed by `npm run demo`. The video files appear under `diagnostics/demo/`.
+
+The diagnostic script captures browser exception stacks, request initiators, response statuses, WebGL availability and JavaScript heap. The memory mode records before/after garbage-collection observations plus allocation samples. Results are written to `diagnostics/` locally. Set `ATLAS_BASE_URL` for an authorized alternate deployment, or `ATLAS_CHROME_CHANNEL=chrome` to use an installed Chrome browser. `ATLAS_LOCAL_TRACE=1` enables local trace capture for Playwright tests; keep those traces local.
+
+See [coverage and prior observations](reports/coverage.md) for the evidence behind the tests. The source application was audited through its browser interface, so backend code and retaining paths were not available for root-cause confirmation.

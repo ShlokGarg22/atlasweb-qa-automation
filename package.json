@@ -1,0 +1,21 @@
+{
+  "name": "atlasweb-qa-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent browser regression tests and technical diagnostics for AtlasWeb",
+  "scripts": {
+    "test": "playwright test tests/public.spec.cjs",
+    "test:authenticated": "playwright test tests/authenticated.spec.cjs",
+    "test:ai": "playwright test tests/ai.spec.cjs",
+    "test:list": "playwright test --list",
+    "report": "playwright show-report",
+    "diagnose": "node scripts/diagnose.cjs",
+    "demo": "node scripts/demo.cjs",
+    "summarize": "node scripts/summarize-results.cjs"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1"
+  }
+}
