@@ -1,0 +1,65 @@
+[
+  {
+    "id": "qa-ml-eval-001",
+    "soilMoisturePct": 39.0,
+    "truth": "healthy",
+    "prediction": "water_stress",
+    "deliberatelyFlipped": true
+  },
+  {
+    "id": "qa-ml-eval-005",
+    "soilMoisturePct": 43.0,
+    "truth": "healthy",
+    "prediction": "healthy",
+    "deliberatelyFlipped": false
+  },
+  {
+    "id": "qa-ml-eval-007",
+    "soilMoisturePct": 45.0,
+    "truth": "healthy",
+    "prediction": "healthy",
+    "deliberatelyFlipped": false
+  },
+  {
+    "id": "qa-ml-eval-012",
+    "soilMoisturePct": 17.0,
+    "truth": "water_stress",
+    "prediction": "healthy",
+    "deliberatelyFlipped": true
+  },
+  {
+    "id": "qa-ml-eval-017",
+    "soilMoisturePct": 41.0,
+    "truth": "healthy",
+    "prediction": "healthy",
+    "deliberatelyFlipped": false
+  },
+  {
+    "id": "qa-ml-eval-021",
+    "soilMoisturePct": 45.0,
+    "truth": "healthy",
+    "prediction": "healthy",
+    "deliberatelyFlipped": false
+  },
+  {
+    "id": "qa-ml-eval-028",
+    "soilMoisturePct": 21.0,
+    "truth": "water_stress",
+    "prediction": "water_stress",
+    "deliberatelyFlipped": false
+  },
+  {
+    "id": "qa-ml-eval-029",
+    "soilMoisturePct": 39.0,
+    "truth": "healthy",
+    "prediction": "healthy",
+    "deliberatelyFlipped": false
+  },
+  {
+    "id": "qa-ml-eval-030",
+    "soilMoisturePct": 23.0,
+    "truth": "water_stress",
+    "prediction": "water_stress",
+    "deliberatelyFlipped": false
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "validSubmissionHTTP": 200,
+  "nonTestSubmissionHTTP": 422,
+  "nonTestGuard": "One extra synthetic non-test key was rejected, no score recorded for invalid batch.",
+  "frozenRows": 30,
+  "train": 15,
+  "validation": 6,
+  "test": 9,
+  "atlasMeasuredScore": {
+    "n": 9,
+    "value": 0.777778,
+    "better": "higher",
+    "metric": "accuracy",
+    "reason": null,
+    "missing": 0,
+    "version": "v1",
+    "accuracy": 0.777778,
+    "answered": 9,
+    "macro_f1": 0.75,
+    "confusion": {
+      "rows": [
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "classes": [
+        "healthy",
+        "water_stress"
+      ],
+      "columns": [
+        "healthy",
+        "water_stress",
+        "(no prediction)"
+      ]
+    },
+    "per_class": {
+      "healthy": {
+        "f1": 0.833333,
+        "recall": 0.833333,
+        "support": 6,
+        "precision": 0.833333,
+        "predicted": 6
+      },
+      "water_stress": {
+        "f1": 0.666667,
+        "recall": 0.666667,
+        "support": 3,
+        "precision": 0.666667,
+        "predicted": 3
+      }
+    },
+    "task_type": "choose_one",
+    "truth_left_out": 0
+  },
+  "independentlyVerified": true,
+  "note": "Synthetic controlled scorer verification, not a trained model or real-world performance benchmark."
+}

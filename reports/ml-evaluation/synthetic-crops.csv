@@ -1,0 +1,31 @@
+id,latitude,longitude,soil_moisture_pct,temperature_c,leaf_health_score,note
+qa-ml-eval-001,28.6010,77.2010,39,24,79,Fictional QA crop healthy
+qa-ml-eval-002,28.6020,77.2020,19,33,44,Fictional QA crop water stress
+qa-ml-eval-003,28.6030,77.2030,41,26,81,Fictional QA crop healthy
+qa-ml-eval-004,28.6040,77.2040,21,35,46,Fictional QA crop water stress
+qa-ml-eval-005,28.6050,77.2050,43,28,83,Fictional QA crop healthy
+qa-ml-eval-006,28.6060,77.2060,23,31,48,Fictional QA crop water stress
+qa-ml-eval-007,28.6070,77.2070,45,23,85,Fictional QA crop healthy
+qa-ml-eval-008,28.6080,77.2080,25,33,50,Fictional QA crop water stress
+qa-ml-eval-009,28.6090,77.2090,47,25,87,Fictional QA crop healthy
+qa-ml-eval-010,28.6100,77.2100,27,35,52,Fictional QA crop water stress
+qa-ml-eval-011,28.6110,77.2110,49,27,89,Fictional QA crop healthy
+qa-ml-eval-012,28.6120,77.2120,17,31,54,Fictional QA crop water stress
+qa-ml-eval-013,28.6130,77.2130,51,29,91,Fictional QA crop healthy
+qa-ml-eval-014,28.6140,77.2140,19,33,43,Fictional QA crop water stress
+qa-ml-eval-015,28.6150,77.2150,39,24,93,Fictional QA crop healthy
+qa-ml-eval-016,28.6160,77.2160,21,35,45,Fictional QA crop water stress
+qa-ml-eval-017,28.6170,77.2170,41,26,78,Fictional QA crop healthy
+qa-ml-eval-018,28.6180,77.2180,23,31,47,Fictional QA crop water stress
+qa-ml-eval-019,28.6190,77.2190,43,28,80,Fictional QA crop healthy
+qa-ml-eval-020,28.6200,77.2200,25,33,49,Fictional QA crop water stress
+qa-ml-eval-021,28.6210,77.2210,45,23,82,Fictional QA crop healthy
+qa-ml-eval-022,28.6220,77.2220,27,35,51,Fictional QA crop water stress
+qa-ml-eval-023,28.6230,77.2230,47,25,84,Fictional QA crop healthy
+qa-ml-eval-024,28.6240,77.2240,17,31,53,Fictional QA crop water stress
+qa-ml-eval-025,28.6250,77.2250,49,27,86,Fictional QA crop healthy
+qa-ml-eval-026,28.6260,77.2260,19,33,42,Fictional QA crop water stress
+qa-ml-eval-027,28.6270,77.2270,51,29,88,Fictional QA crop healthy
+qa-ml-eval-028,28.6280,77.2280,21,35,44,Fictional QA crop water stress
+qa-ml-eval-029,28.6290,77.2290,39,24,90,Fictional QA crop healthy
+qa-ml-eval-030,28.6300,77.2300,23,31,46,Fictional QA crop water stress

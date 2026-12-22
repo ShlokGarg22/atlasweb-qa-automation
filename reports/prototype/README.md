@@ -16,4 +16,4 @@ This independent, static proof of concept demonstrates the B-00 fix. The shell a
 
 ![Actual context-loss test with workspace visible](context-loss.png)
 
-[Machine-readable test results](results.json). The source in `docs/` is a standalone demonstration, not a change to the production AtlasWeb application. Run `npm run prototype` locally or `npm run test:prototype` for all three tests.
+[Machine-readable test results](results.json). All three checks also passed independently in the [prototype-regression GitHub Actions job](https://github.com/ShlokGarg22/atlasweb-qa-automation/actions/runs/51029523461). The [live GitHub Pages prototype](https://shlokgarg22.github.io/atlasweb-qa-automation/) was smoke-tested for startup, failure, workspace search and recovery. The source in `docs/` is a standalone demonstration, not a change to the production AtlasWeb application. Run `npm run prototype` locally or `npm run test:prototype` for all three tests.

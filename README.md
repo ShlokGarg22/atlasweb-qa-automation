@@ -81,7 +81,7 @@ Chrome and Edge must be installed for their public probes. `ATLAS_EDGE_PATH` can
 
 ## Working graphics-fallback prototype and engineering plan
 
-[Prototype source](docs/index.html) · [Test evidence and screenshots](reports/prototype/README.md) · [Engineering roadmap](reports/engineering-roadmap.md)
+[Live working prototype](https://shlokgarg22.github.io/atlasweb-qa-automation/) · [Prototype source](docs/index.html) · [Test evidence and screenshots](reports/prototype/README.md) · [Engineering roadmap](reports/engineering-roadmap.md)
 
 This independent prototype demonstrates a potential B-00 fix. The application shell renders separately from WebGL. Navigation and sample data tools stay usable even when graphics initialization fails or the graphics context is lost. It does not modify AtlasWeb's deployed code or require authentication.
 
@@ -92,3 +92,7 @@ npm run test:prototype
 ```
 
 Use the prototype's simulated failure control to see the recovery flow. The automated suite checks normal graphics and local simulation, a real Chrome instance with WebGL disabled, and actual WebGL context loss/restoration. GitHub Actions has a separate job for these offline tests.
+
+## End-to-end synthetic ML scoring
+
+[Verified ML evaluation experiment](reports/ml-evaluation/README.md) covers 30 fictional items, a frozen 15/6/9 split, intentionally imperfect test predictions and an independent scoring check. Atlas rejected a non-test item with HTTP 422 and measured the valid nine-row batch at 77.7778% accuracy and 0.75 macro-F1, matching independently calculated values. Reproduce the calculation with `node scripts/verify-synthetic-score.cjs reports/ml-evaluation/predictions.json`.
