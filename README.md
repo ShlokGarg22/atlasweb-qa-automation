@@ -2,7 +2,7 @@
 
 Independent product QA and engineering audit companion. This repository contains reproducible Playwright checks, a public regression pipeline, and browser diagnostics that trace the critical black-screen and pre-authentication request defects. It is based on the AtlasWeb audit performed on 22 December 2026.
 
-[Latest local results](reports/latest-run.md) · [Coverage and evidence](reports/coverage.md) · [Demo recordings](reports/demo/README.md) · [GitHub Actions runs](https://github.com/ShlokGarg22/atlasweb-qa-automation/actions) · [Issue tracker](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues)
+[Latest local results](reports/latest-run.md) · [Coverage and evidence](reports/coverage.md) · [Narrated walkthrough](reports/demo/atlasweb-audit-walkthrough.mp4) · [Demo recordings](reports/demo/README.md) · [GitHub Actions runs](https://github.com/ShlokGarg22/atlasweb-qa-automation/actions) · [Issue tracker](https://github.com/ShlokGarg22/atlasweb-qa-automation/issues)
 
 ## Quick start
 
@@ -96,3 +96,4 @@ Use the prototype's simulated failure control to see the recovery flow. The auto
 ## End-to-end synthetic ML scoring
 
 [Verified ML evaluation experiment](reports/ml-evaluation/README.md) covers 30 fictional items, a frozen 15/6/9 split, intentionally imperfect test predictions and an independent scoring check. Atlas rejected a non-test item with HTTP 422 and measured the valid nine-row batch at 77.7778% accuracy and 0.75 macro-F1, matching independently calculated values. Reproduce the calculation with `node scripts/verify-synthetic-score.cjs reports/ml-evaluation/predictions.json`.
+
